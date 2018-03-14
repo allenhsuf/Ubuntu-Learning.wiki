@@ -130,6 +130,7 @@ Push the files:
 
 `git push origin master`
 
+   Related commands:
     * git log
     * git diff
     * git diff HEAD
