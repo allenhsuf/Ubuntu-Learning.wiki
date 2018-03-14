@@ -118,9 +118,9 @@ If you want to change the url, then you can used the following command down belo
 
 `$ git remote set-url ssh://allenhsu@ubuntu/hit/allen_project.git`
 
-Fetch the files:
+Fetch the files:??
 
-`$ git fetch origin`
+`$ git fetch origin master`
 
 Push the files:
 
