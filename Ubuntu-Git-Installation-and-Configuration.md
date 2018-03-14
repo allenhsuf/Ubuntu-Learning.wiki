@@ -94,7 +94,7 @@ Fix ownership of repository
 `git push origin master`
 
 ***
-# Fetch and Pull Operations
+# Fetch and Push Operations
 
 Create your folder where prepares for fetching the files location.
 
@@ -122,6 +122,10 @@ Fetch the files:
 
 `$ git fetch origin`
 
-Pull the files:
+Push the files:
+
+`git add .`
+
+`git commit -m "MESSAGE YOU WANT"`
 
 `git pull origin`
