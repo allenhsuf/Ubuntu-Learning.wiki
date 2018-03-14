@@ -128,4 +128,4 @@ Push the files:
 
 `git commit -m "MESSAGE YOU WANT"`
 
-`git pull origin`
+`git push origin master`
