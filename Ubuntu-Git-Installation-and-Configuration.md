@@ -129,3 +129,10 @@ Push the files:
 `git commit -m "MESSAGE YOU WANT"`
 
 `git push origin master`
+
+    * git log
+    * git diff
+    * git diff HEAD
+    * git diff --cached
+    * git diff --staged
+    * git diff HEAD^ HEAD
