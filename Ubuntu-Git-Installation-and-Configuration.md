@@ -93,3 +93,35 @@ Fix ownership of repository
 
 `git push origin master`
 
+***
+# Fetch and Pull Operations
+
+Create your folder where prepares for fetching the files location.
+
+`$ mkdir /your-work-path/projects`
+
+Enter this folder
+
+`$ cd ./projects`
+
+And initial the git.
+
+`$ git init`
+
+Config your remote location of repository.
+
+My username is allenhsu, and the repository is located in /var/git/allen_project.git.
+
+`$ git remote add origin ssh://allenhsu@127.0.0.1/git/allen_project.git`
+
+If you want to change the url, then you can used the following command down below
+
+`$ git remote set-url ssh://allenhsu@ubuntu/hit/allen_project.git`
+
+Fetch the files:
+
+`$ git fetch origin`
+
+Pull the files:
+
+`git pull origin`
