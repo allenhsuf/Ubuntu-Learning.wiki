@@ -1,12 +1,16 @@
-注意事項
+## 注意事項
 由 project/.git/config 可知: (若有更多, 亦可由此得知)
 
-origin(remote) 是 Repository 的版本
-master(branch) 是 local 端, 正在修改的版本
+* origin(remote) 是 Repository 的版本
+* master(branch) 是 local 端, 正在修改的版本
 平常沒事不要去動到 origin, 如果動到, 可用 git reset --hard 回覆到沒修改的狀態.
 
+bc asdada2@
+@fdsfds@
 
-Git 新增檔案
+
+## Git 新增檔案
+<pre><code>
 git add . # 將資料先暫存到 staging area, add 之後再新增的資料, 於此次 commit 不會含在裡面.
 git add filename
 git add modify-file # 修改過的檔案, 也要 add. (不然 commit 要加上 -a 的參數)
@@ -31,6 +35,7 @@ git branch new-branch v1 # 由 tag(v1) 產生新的 branch(new-branch)
 git branch -d new-branch # 刪除 new-branch
 git branch -D new-branch # 強制刪除 new-branch
 git checkout -b new-branch test # 產生新的 branch, 並同時切換過去 new-branch
+</code></pre>
 # 與 remote repository 有關
 git branch -r # 列出所有 Repository branch
 git branch -a # 列出所有 branch
