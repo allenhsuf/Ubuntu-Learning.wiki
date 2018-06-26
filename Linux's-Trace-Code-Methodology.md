@@ -4,4 +4,5 @@
 `cscope -R -q`
 
 List all of the definitions of the last tag
+
 `ts`
